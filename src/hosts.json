@@ -2819,5 +2819,19 @@
     "hostprivacyurl": "https:\/\/listenbox.app\/privacy",
     "notes": "",
     "pi-slug": "listenbox"
+  },
+  {
+    "pattern": "audio.prosper-stream.com",
+    "rss-pattern": "prosper-social.com",
+    "hostname": "Prosper Social",
+    "retailer": "1",
+    "iab": "0",
+    "abilities_stats": "0",
+    "abilities_tracking": "0",
+    "abilities_dynamicaudio": "0",
+    "hosturl": "https://prosper-social.com/",
+    "hostprivacyurl": "https://about.prosper-social.com/privacy",
+    "notes": "European creator platform (Paris, France): podcast hosting with RSS, articles and newsletters",
+    "pi-slug": "prosper-social.com"
   }
 ]
