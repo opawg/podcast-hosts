@@ -2833,5 +2833,18 @@
     "hostprivacyurl": "https://about.prosper-social.com/privacy",
     "notes": "European creator platform (Paris, France): podcast hosting with RSS, articles and newsletters",
     "pi-slug": "prosper-social.com"
+  },
+  {
+    "pattern": "app.leancast.net",
+    "rss-pattern": "leancast.net",
+    "hostname": "LeanCast",
+    "retailer": "1",
+    "iab": "0",
+    "abilities_stats": "1",
+    "abilities_tracking": "0",
+    "abilities_dynamicaudio": "0",
+    "hosturl": "https://leancast.net",
+    "hostprivacyurl": "https://app.leancast.net/privacy",
+    "notes": ""
   }
 ]
