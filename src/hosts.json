@@ -251,7 +251,21 @@
     "notes": "DAI detailed here: https:\/\/bcast.fm\/features - no attribution visible",
     "pi-slug": "bcast.fm"
   },
-    {
+  {
+    "pattern": "media.beamly.com",
+    "rss-pattern": "feeds.beamly.com",
+    "hostname": "Beamly",
+    "retailer": "1",
+    "iab": "0",
+    "abilities_stats": "1",
+    "abilities_tracking": "0",
+    "abilities_dynamicaudio": "0",
+    "hosturl": "https:\/\/beamly.com",
+    "hostprivacyurl": "https:\/\/beamly.com\/privacy-policy\/",
+    "notes": "",
+    "pi-slug": "beamly.com"
+  },
+  {
     "pattern": "media.beehiiv.com",
     "rss-pattern": "rss.beehiiv.com",
     "hostname": "beehiiv",
