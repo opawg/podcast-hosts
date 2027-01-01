@@ -2859,6 +2859,7 @@
     "abilities_dynamicaudio": "0",
     "hosturl": "https://leancast.net",
     "hostprivacyurl": "https://app.leancast.net/privacy",
-    "notes": ""
+    "notes": "",
+    "pi-slug": "leancast"
   }
 ]
